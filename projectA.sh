@@ -3,7 +3,7 @@
 #Author : Max K
 #Date : 24-08-2025
 
-#Description : This file is used is used to install dynamically some packahes and some plugins to the system
+#Description : This file is used is used to install dynamically some packages and some plugins to the system
 
 dpkg --version
 
